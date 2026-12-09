@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Resolution of Open Problem 3.3(d) on $\mathrm{SU}(3)$ $G_2$ Instanton Limits (arXiv:1812.11867v1)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/su3-g2-instanton-limit-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"

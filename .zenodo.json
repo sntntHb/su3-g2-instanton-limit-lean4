@@ -1,0 +1,23 @@
+{
+  "title": "Resolution of Open Problem 3.3(d) on $\\mathrm{SU}(3)$ $G_2$ Instanton Limits (arXiv:1812.11867v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization resolving Section 3.3, Open Problem (d) (source/main.tex, line 1147) of J. D. Lotay and G. Oliveira, G2-instantons on noncompact G2-manifolds: results and open problems (arXiv:1812.11867v1; Fields Institute Communications, Springer).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1812.11867",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

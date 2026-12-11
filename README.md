@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4728](https://img.shields.io/badge/unsolved--science-PR%20%234728-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4728)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990800.svg)](https://doi.org/10.5281/zenodo.24990800)
+[![Verify Lean 4](https://github.com/sntntHb/su3-g2-instanton-limit-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/su3-g2-instanton-limit-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization resolving **Section 3.3, Open Problem (d)** (`source/main.tex`, line 1147) of J. D. Lotay and G. Oliveira, *G2-instantons on noncompact G2-manifolds: results and open problems* (`arXiv:1812.11867v1`; Fields Institute Communications, Springer).
 
